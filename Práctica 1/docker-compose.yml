@@ -7,11 +7,12 @@ networks:
 volumes:
   roach1-data:
   roach2-data:
+  roach3-data:
   cloudbeaver-data:
 
 services:
   roach1:
-    image: cockroachdb/cockroach:v26.1.0
+    image: cockroachdb/cockroach:v24.1.6
     container_name: roach1
     hostname: roach1
     networks:
@@ -21,10 +22,10 @@ services:
       - "8080:8080"
     volumes:
       - roach1-data:/cockroach/cockroach-data
-    command: start --insecure --join=roach1,roach2 --listen-addr=0.0.0.0:26257 --advertise-addr=roach1:26257
+    command: start --insecure --join=roach1,roach2,roach3 --listen-addr=0.0.0.0:26257 --advertise-addr=roach1:26257
 
   roach2:
-    image: cockroachdb/cockroach:v26.1.0
+    image: cockroachdb/cockroach:v24.1.6
     container_name: roach2
     hostname: roach2
     networks:
@@ -33,12 +34,27 @@ services:
       - "26258:26257"
     volumes:
       - roach2-data:/cockroach/cockroach-data
-    command: start --insecure --join=roach1,roach2 --listen-addr=0.0.0.0:26257 --advertise-addr=roach2:26257
+    command: start --insecure --join=roach1,roach2,roach3 --listen-addr=0.0.0.0:26257 --advertise-addr=roach2:26257
     depends_on:
       - roach1
+  
+  roach3:
+    image: cockroachdb/cockroach:v24.1.6
+    container_name: roach3
+    hostname: roach3
+    networks:
+      - cockroach-net
+    ports:
+      - "26259:26257"
+    volumes:
+      - roach3-data:/cockroach/cockroach-data
+    command: start --insecure --join=roach1,roach2,roach3 --listen-addr=0.0.0.0:26257 --advertise-addr=roach3:26257
+    depends_on:
+      - roach1
+      - roach2
 
   init-cluster:
-    image: cockroachdb/cockroach:v26.1.0
+    image: cockroachdb/cockroach:v24.1.6
     networks:
       - cockroach-net
     volumes:
@@ -52,6 +68,7 @@ services:
     depends_on:
       - roach1
       - roach2
+      - roach3
 
   cloudbeaver:
     image: dbeaver/cloudbeaver:latest
@@ -65,3 +82,4 @@ services:
     depends_on:
       - roach1
       - roach2
+      - roach3
