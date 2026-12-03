@@ -152,6 +152,8 @@ Práctica 2 NoSQL/
 │   ├── hobbies.json
 │   ├── recompensas.json
 │   └── estudiantes.json
+├── patches/
+│   └── router.js             # router.js de mongo-express parcheado (ver arriba)
 ├── scripts/
 │   ├── init.sh               # rs.initiate + mongoimport + índices
 │   └── queries.js            # las 5 consultas como aggregation pipelines

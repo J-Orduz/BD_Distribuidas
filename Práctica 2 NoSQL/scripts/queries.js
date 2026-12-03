@@ -1,15 +1,11 @@
-// ============================================================
 // Práctica 2 - BD Distribuidas NoSQL (MongoDB)
 // Consultas equivalentes a Querys.sql de la Práctica 1
 //
 // Ejecutar con:
 //   docker compose exec mongo1 mongosh distribuidas /scripts/queries.js
-// ============================================================
 
-// ------------------------------------------------------------
 // 1) Top 3 de los hobbies más realizados
 //    SQL: JOIN hobbies_estudiante + hobbies, COUNT, GROUP BY, ORDER BY DESC, LIMIT 3
-// ------------------------------------------------------------
 print("\n=== 1) Top 3 de los hobbies más realizados ===");
 printjson(
   db.estudiantes.aggregate([
@@ -23,10 +19,8 @@ printjson(
   ]).toArray()
 );
 
-// ------------------------------------------------------------
 // 2) Top 13 hobbies realizados por más tiempo
 //    SQL: JOIN + SUM(cantidad_horas) GROUP BY + ORDER BY DESC, LIMIT 13
-// ------------------------------------------------------------
 print("\n=== 2) Top 13 hobbies realizados por más tiempo ===");
 printjson(
   db.estudiantes.aggregate([
@@ -40,11 +34,9 @@ printjson(
   ]).toArray()
 );
 
-// ------------------------------------------------------------
 // 3) Top 5 estudiantes con más tiempo en sus hobbies
 //    SQL: JOIN estudiantes + hobbies_estudiante, SUM, GROUP BY, LIMIT 5
 //    (en Mongo no hace falta JOIN: los hobbies ya están embebidos)
-// ------------------------------------------------------------
 print("\n=== 3) Top 5 estudiantes con más tiempo en sus hobbies ===");
 printjson(
   db.estudiantes.aggregate([
@@ -55,10 +47,8 @@ printjson(
   ]).toArray()
 );
 
-// ------------------------------------------------------------
 // 4) Hobbies que valen más que el promedio de recompensas
 //    SQL: JOIN hobbies + recompensas, WHERE recompensa > AVG(recompensas)
-// ------------------------------------------------------------
 print("\n=== 4) Hobbies con recompensa sobre el promedio ===");
 const promedio = db.recompensas.aggregate([
   { $group: { _id: null, avg: { $avg: "$recompensa" } } }
@@ -74,14 +64,8 @@ printjson(
   ]).toArray()
 );
 
-// ------------------------------------------------------------
 // 5) Top 10 estudiantes con más dinero ganado (recompensa * hora)
 //    SQL: 3 JOINs + SUM(recompensa) GROUP BY + LIMIT 10
-//    Ojo: el SQL original suma la recompensa tantas veces como filas
-//    tiene el estudiante (sin multiplicar por horas), aunque el
-//    comentario diga "recompensa * hora". Aquí se replica tal cual
-//    el comportamiento del SQL para que los resultados coincidan.
-// ------------------------------------------------------------
 print("\n=== 5) Top 10 estudiantes con más dinero ganado ===");
 printjson(
   db.estudiantes.aggregate([

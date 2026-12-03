@@ -91,10 +91,13 @@ services:
   mongo-express:
     image: mongo-express:1.0.2-20
     container_name: mongo-express
+    restart: unless-stopped
     networks:
       - mongo-net
     ports:
       - "8081:8081"
+    volumes:
+      - ./patches/router.js:/app/lib/router.js:ro
     environment:
       ME_CONFIG_MONGODB_URL: "mongodb://mongo1:27017,mongo2:27017,mongo3:27017/?replicaSet=rs0"
       ME_CONFIG_BASICAUTH: "false"
