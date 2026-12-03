@@ -1,0 +1,102 @@
+name: BD Distribuidas NoSQL
+
+networks:
+  mongo-net:
+    driver: bridge
+
+volumes:
+  mongo1-data:
+  mongo2-data:
+  mongo3-data:
+  mongo-express-data:
+
+services:
+  # Replica set de MongoDB con 3 nodos
+  mongo1:
+    image: mongo:7.0
+    container_name: mongo1
+    hostname: mongo1
+    networks:
+      - mongo-net
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo1-data:/data/db
+      - ./scripts:/scripts:ro
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27017"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  mongo2:
+    image: mongo:7.0
+    container_name: mongo2
+    hostname: mongo2
+    networks:
+      - mongo-net
+    ports:
+      - "27018:27017"
+    volumes:
+      - mongo2-data:/data/db
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27017"]
+    depends_on:
+      - mongo1
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  mongo3:
+    image: mongo:7.0
+    container_name: mongo3
+    hostname: mongo3
+    networks:
+      - mongo-net
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongo3-data:/data/db
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27017"]
+    depends_on:
+      - mongo1
+      - mongo2
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # Inicializa el replica set (rs.initiate), espera a que haya
+  # primario y carga la semilla (hobbies, recompensas, estudiantes)
+  init-cluster:
+    image: mongo:7.0
+    networks:
+      - mongo-net
+    volumes:
+      - ./data:/seed:ro
+      - ./scripts:/scripts:ro
+    entrypoint: ["/bin/bash", "/scripts/init.sh"]
+    depends_on:
+      mongo1:
+        condition: service_healthy
+      mongo2:
+        condition: service_healthy
+      mongo3:
+        condition: service_healthy
+
+  # UI web para explorar la BD
+  mongo-express:
+    image: mongo-express:1.0.2-20
+    container_name: mongo-express
+    networks:
+      - mongo-net
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_URL: "mongodb://mongo1:27017,mongo2:27017,mongo3:27017/?replicaSet=rs0"
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      - init-cluster

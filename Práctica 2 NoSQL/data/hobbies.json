@@ -1,0 +1,122 @@
+[
+ {
+  "_id": 1,
+  "nombre_hobbie": "Dormir"
+ },
+ {
+  "_id": 2,
+  "nombre_hobbie": "Hacer Oficio"
+ },
+ {
+  "_id": 3,
+  "nombre_hobbie": "Sacar las perritas"
+ },
+ {
+  "_id": 4,
+  "nombre_hobbie": "Leer libros"
+ },
+ {
+  "_id": 5,
+  "nombre_hobbie": "Jugar videojuegos"
+ },
+ {
+  "_id": 6,
+  "nombre_hobbie": "Cocinar"
+ },
+ {
+  "_id": 7,
+  "nombre_hobbie": "Hacer ejercicio"
+ },
+ {
+  "_id": 8,
+  "nombre_hobbie": "Escuchar música"
+ },
+ {
+  "_id": 9,
+  "nombre_hobbie": "Dibujar y pintar"
+ },
+ {
+  "_id": 10,
+  "nombre_hobbie": "Aprender idiomas"
+ },
+ {
+  "_id": 11,
+  "nombre_hobbie": "Fotografía"
+ },
+ {
+  "_id": 12,
+  "nombre_hobbie": "Ver series y películas"
+ },
+ {
+  "_id": 13,
+  "nombre_hobbie": "Jardinería"
+ },
+ {
+  "_id": 14,
+  "nombre_hobbie": "Tocar un instrumento"
+ },
+ {
+  "_id": 15,
+  "nombre_hobbie": "Escribir novelas de terror"
+ },
+ {
+  "_id": 16,
+  "nombre_hobbie": "Meditar sobre mi existencia"
+ },
+ {
+  "_id": 17,
+  "nombre_hobbie": "Viajar"
+ },
+ {
+  "_id": 18,
+  "nombre_hobbie": "Programar"
+ },
+ {
+  "_id": 19,
+  "nombre_hobbie": "Bailar el himno nacional"
+ },
+ {
+  "_id": 20,
+  "nombre_hobbie": "Ciclismo"
+ },
+ {
+  "_id": 21,
+  "nombre_hobbie": "Manualidades"
+ },
+ {
+  "_id": 22,
+  "nombre_hobbie": "Nadar"
+ },
+ {
+  "_id": 23,
+  "nombre_hobbie": "Senderismo"
+ },
+ {
+  "_id": 24,
+  "nombre_hobbie": "Stalkear a mi crush"
+ },
+ {
+  "_id": 25,
+  "nombre_hobbie": "Bajar de elo en ranked"
+ },
+ {
+  "_id": 26,
+  "nombre_hobbie": "Planear la conquista de Panamá"
+ },
+ {
+  "_id": 27,
+  "nombre_hobbie": "Conquistar góticas"
+ },
+ {
+  "_id": 28,
+  "nombre_hobbie": "Conquistar gomelitas"
+ },
+ {
+  "_id": 29,
+  "nombre_hobbie": "Invertir en bitcoin"
+ },
+ {
+  "_id": 30,
+  "nombre_hobbie": "Sacar a Colombia del 3er mundo"
+ }
+]

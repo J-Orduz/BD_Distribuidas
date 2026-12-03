@@ -1,0 +1,122 @@
+[
+ {
+  "hobbie_id": 1,
+  "recompensa": 10
+ },
+ {
+  "hobbie_id": 2,
+  "recompensa": 50
+ },
+ {
+  "hobbie_id": 3,
+  "recompensa": 20
+ },
+ {
+  "hobbie_id": 4,
+  "recompensa": 30
+ },
+ {
+  "hobbie_id": 5,
+  "recompensa": 15
+ },
+ {
+  "hobbie_id": 6,
+  "recompensa": 40
+ },
+ {
+  "hobbie_id": 7,
+  "recompensa": 100
+ },
+ {
+  "hobbie_id": 8,
+  "recompensa": 10
+ },
+ {
+  "hobbie_id": 9,
+  "recompensa": 35
+ },
+ {
+  "hobbie_id": 10,
+  "recompensa": 60
+ },
+ {
+  "hobbie_id": 11,
+  "recompensa": 45
+ },
+ {
+  "hobbie_id": 12,
+  "recompensa": 15
+ },
+ {
+  "hobbie_id": 13,
+  "recompensa": 25
+ },
+ {
+  "hobbie_id": 14,
+  "recompensa": 55
+ },
+ {
+  "hobbie_id": 15,
+  "recompensa": 35
+ },
+ {
+  "hobbie_id": 16,
+  "recompensa": 20
+ },
+ {
+  "hobbie_id": 17,
+  "recompensa": 70
+ },
+ {
+  "hobbie_id": 18,
+  "recompensa": 65
+ },
+ {
+  "hobbie_id": 19,
+  "recompensa": 45
+ },
+ {
+  "hobbie_id": 20,
+  "recompensa": 50
+ },
+ {
+  "hobbie_id": 21,
+  "recompensa": 30
+ },
+ {
+  "hobbie_id": 22,
+  "recompensa": 50
+ },
+ {
+  "hobbie_id": 23,
+  "recompensa": 55
+ },
+ {
+  "hobbie_id": 24,
+  "recompensa": 1
+ },
+ {
+  "hobbie_id": 25,
+  "recompensa": 5
+ },
+ {
+  "hobbie_id": 26,
+  "recompensa": 80
+ },
+ {
+  "hobbie_id": 27,
+  "recompensa": 100
+ },
+ {
+  "hobbie_id": 28,
+  "recompensa": 100
+ },
+ {
+  "hobbie_id": 29,
+  "recompensa": 3
+ },
+ {
+  "hobbie_id": 30,
+  "recompensa": 90
+ }
+]

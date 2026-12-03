@@ -1,0 +1,6274 @@
+[
+ {
+  "_id": "20221020001",
+  "nombre": "Carlos Mendoza",
+  "fecha_nacimiento": {
+   "$date": "2004-03-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020002",
+  "nombre": "Ana María Silva",
+  "fecha_nacimiento": {
+   "$date": "2005-07-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020003",
+  "nombre": "Luis Fernando Gómez",
+  "fecha_nacimiento": {
+   "$date": "2003-11-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020004",
+  "nombre": "Alejandro Martínez",
+  "fecha_nacimiento": {
+   "$date": "2004-05-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020005",
+  "nombre": "Valentina Rodríguez",
+  "fecha_nacimiento": {
+   "$date": "2005-09-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020006",
+  "nombre": "Mateo López",
+  "fecha_nacimiento": {
+   "$date": "2003-02-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020007",
+  "nombre": "Sofía Hernández",
+  "fecha_nacimiento": {
+   "$date": "2004-11-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020008",
+  "nombre": "Santiago Pérez",
+  "fecha_nacimiento": {
+   "$date": "2005-01-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020009",
+  "nombre": "Isabella González",
+  "fecha_nacimiento": {
+   "$date": "2002-08-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020010",
+  "nombre": "Sebastián García",
+  "fecha_nacimiento": {
+   "$date": "2004-07-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020011",
+  "nombre": "Camila Sánchez",
+  "fecha_nacimiento": {
+   "$date": "2003-12-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020012",
+  "nombre": "Nicolás Ramírez",
+  "fecha_nacimiento": {
+   "$date": "2005-04-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020013",
+  "nombre": "Mariana Torres",
+  "fecha_nacimiento": {
+   "$date": "2004-10-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 2
+   }
+  ]
+ },
+ {
+  "_id": "20221020014",
+  "nombre": "Samuel Díaz",
+  "fecha_nacimiento": {
+   "$date": "2003-06-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020015",
+  "nombre": "Daniela Flores",
+  "fecha_nacimiento": {
+   "$date": "2005-03-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020016",
+  "nombre": "Lucas Vázquez",
+  "fecha_nacimiento": {
+   "$date": "2004-01-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020017",
+  "nombre": "Gabriela Castro",
+  "fecha_nacimiento": {
+   "$date": "2002-11-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020018",
+  "nombre": "Diego Romero",
+  "fecha_nacimiento": {
+   "$date": "2005-08-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020019",
+  "nombre": "Victoria Suárez",
+  "fecha_nacimiento": {
+   "$date": "2003-05-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020020",
+  "nombre": "Benjamin Ortega",
+  "fecha_nacimiento": {
+   "$date": "2004-09-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020021",
+  "nombre": "Natalia Morales",
+  "fecha_nacimiento": {
+   "$date": "2005-12-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020022",
+  "nombre": "Tomás Herrera",
+  "fecha_nacimiento": {
+   "$date": "2003-04-13T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020023",
+  "nombre": "Lucía Medina",
+  "fecha_nacimiento": {
+   "$date": "2004-06-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020024",
+  "nombre": "Joaquín Vargas",
+  "fecha_nacimiento": {
+   "$date": "2002-03-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020025",
+  "nombre": "Martina Rojas",
+  "fecha_nacimiento": {
+   "$date": "2005-02-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 25,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020026",
+  "nombre": "Andrés Delgado",
+  "fecha_nacimiento": {
+   "$date": "2004-08-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 26,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020027",
+  "nombre": "Elena Silva",
+  "fecha_nacimiento": {
+   "$date": "2003-10-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 27,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020028",
+  "nombre": "Matías Muñoz",
+  "fecha_nacimiento": {
+   "$date": "2005-07-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020029",
+  "nombre": "Paula Ríos",
+  "fecha_nacimiento": {
+   "$date": "2004-12-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 29,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020030",
+  "nombre": "Felipe Méndez",
+  "fecha_nacimiento": {
+   "$date": "2002-05-23T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 30,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020031",
+  "nombre": "Antonia Cruz",
+  "fecha_nacimiento": {
+   "$date": "2005-11-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020032",
+  "nombre": "Gabriel Reyes",
+  "fecha_nacimiento": {
+   "$date": "2003-01-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020033",
+  "nombre": "Sara Mendoza",
+  "fecha_nacimiento": {
+   "$date": "2004-04-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020034",
+  "nombre": "Juan Pablo Cabrera",
+  "fecha_nacimiento": {
+   "$date": "2005-06-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020035",
+  "nombre": "Fernanda Sandoval",
+  "fecha_nacimiento": {
+   "$date": "2002-09-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020036",
+  "nombre": "Leonardo Salazar",
+  "fecha_nacimiento": {
+   "$date": "2004-02-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 2
+   }
+  ]
+ },
+ {
+  "_id": "20221020037",
+  "nombre": "Valeria Godoy",
+  "fecha_nacimiento": {
+   "$date": "2003-07-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020038",
+  "nombre": "Emmanuel Peña",
+  "fecha_nacimiento": {
+   "$date": "2005-10-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020039",
+  "nombre": "Catalina Miranda",
+  "fecha_nacimiento": {
+   "$date": "2004-03-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020040",
+  "nombre": "Daniel Benítez",
+  "fecha_nacimiento": {
+   "$date": "2002-12-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020041",
+  "nombre": "Constanza Campos",
+  "fecha_nacimiento": {
+   "$date": "2005-05-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020042",
+  "nombre": "Bautista Fuentes",
+  "fecha_nacimiento": {
+   "$date": "2003-08-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020043",
+  "nombre": "Javiera Carrasco",
+  "fecha_nacimiento": {
+   "$date": "2004-11-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020044",
+  "nombre": "Julián Soto",
+  "fecha_nacimiento": {
+   "$date": "2006-01-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020045",
+  "nombre": "Ignacia Carmona",
+  "fecha_nacimiento": {
+   "$date": "2003-03-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020046",
+  "nombre": "Agustín Sepúlveda",
+  "fecha_nacimiento": {
+   "$date": "2005-04-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020047",
+  "nombre": "Francisca Ibáñez",
+  "fecha_nacimiento": {
+   "$date": "2004-06-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020048",
+  "nombre": "Rodrigo Aguilera",
+  "fecha_nacimiento": {
+   "$date": "2002-10-31T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020049",
+  "nombre": "Camila Pardo",
+  "fecha_nacimiento": {
+   "$date": "2005-09-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020050",
+  "nombre": "Álvaro Arenas",
+  "fecha_nacimiento": {
+   "$date": "2003-02-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020051",
+  "nombre": "Emilia Bravo",
+  "fecha_nacimiento": {
+   "$date": "2004-07-28T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020052",
+  "nombre": "Ignacio Vera",
+  "fecha_nacimiento": {
+   "$date": "2005-12-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020053",
+  "nombre": "Florencia Solís",
+  "fecha_nacimiento": {
+   "$date": "2002-04-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020054",
+  "nombre": "Hugo Alarcón",
+  "fecha_nacimiento": {
+   "$date": "2004-09-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020055",
+  "nombre": "Montserrat Vidal",
+  "fecha_nacimiento": {
+   "$date": "2003-05-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020056",
+  "nombre": "Manuel Gallardo",
+  "fecha_nacimiento": {
+   "$date": "2005-08-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020057",
+  "nombre": "Rafaela Barraza",
+  "fecha_nacimiento": {
+   "$date": "2004-01-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 27,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020058",
+  "nombre": "Marcos Sanhueza",
+  "fecha_nacimiento": {
+   "$date": "2001-11-16T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020059",
+  "nombre": "Isidora Donoso",
+  "fecha_nacimiento": {
+   "$date": "2005-03-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 29,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020060",
+  "nombre": "Cristóbal Pinto",
+  "fecha_nacimiento": {
+   "$date": "2003-06-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 30,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020061",
+  "nombre": "Maite Farías",
+  "fecha_nacimiento": {
+   "$date": "2004-10-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020062",
+  "nombre": "Francisco Caviedes",
+  "fecha_nacimiento": {
+   "$date": "2005-07-13T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020063",
+  "nombre": "Amanda Guzmán",
+  "fecha_nacimiento": {
+   "$date": "2002-01-26T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020064",
+  "nombre": "Gonzalo Pacheco",
+  "fecha_nacimiento": {
+   "$date": "2004-12-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020065",
+  "nombre": "Josefina Lagos",
+  "fecha_nacimiento": {
+   "$date": "2003-09-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020066",
+  "nombre": "Simón Jerez",
+  "fecha_nacimiento": {
+   "$date": "2005-02-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020067",
+  "nombre": "Trinidad Leiva",
+  "fecha_nacimiento": {
+   "$date": "2004-05-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020068",
+  "nombre": "Kevin Inostroza",
+  "fecha_nacimiento": {
+   "$date": "2002-07-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020069",
+  "nombre": "Pía Maturana",
+  "fecha_nacimiento": {
+   "$date": "2005-10-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020070",
+  "nombre": "Vicente Toledo",
+  "fecha_nacimiento": {
+   "$date": "2003-03-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020071",
+  "nombre": "Estefanía Becerra",
+  "fecha_nacimiento": {
+   "$date": "2004-08-16T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020072",
+  "nombre": "Fabian Bustos",
+  "fecha_nacimiento": {
+   "$date": "2005-01-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020073",
+  "nombre": "Julieta Parra",
+  "fecha_nacimiento": {
+   "$date": "2001-12-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 26,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020074",
+  "nombre": "Maximiliano Leyton",
+  "fecha_nacimiento": {
+   "$date": "2004-04-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020075",
+  "nombre": "Renata Arriagada",
+  "fecha_nacimiento": {
+   "$date": "2003-11-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 30,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020076",
+  "nombre": "Pedro Valenzuela",
+  "fecha_nacimiento": {
+   "$date": "2005-06-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020077",
+  "nombre": "Amparo Saavedra",
+  "fecha_nacimiento": {
+   "$date": "2004-09-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020078",
+  "nombre": "Camilo Orellana",
+  "fecha_nacimiento": {
+   "$date": "2002-02-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020079",
+  "nombre": "Alondra Henríquez",
+  "fecha_nacimiento": {
+   "$date": "2005-05-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020080",
+  "nombre": "Renato Baeza",
+  "fecha_nacimiento": {
+   "$date": "2003-08-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020081",
+  "nombre": "Colomba Palacios",
+  "fecha_nacimiento": {
+   "$date": "2004-11-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020082",
+  "nombre": "Damián Salinas",
+  "fecha_nacimiento": {
+   "$date": "2006-03-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 2
+   }
+  ]
+ },
+ {
+  "_id": "20221020083",
+  "nombre": "Pascal Villegas",
+  "fecha_nacimiento": {
+   "$date": "2003-04-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020084",
+  "nombre": "Alonso Espinoza",
+  "fecha_nacimiento": {
+   "$date": "2005-07-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020085",
+  "nombre": "Josefa Carvajal",
+  "fecha_nacimiento": {
+   "$date": "2004-10-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020086",
+  "nombre": "Luciano Gómez",
+  "fecha_nacimiento": {
+   "$date": "2001-10-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020087",
+  "nombre": "Macarena Ortiz",
+  "fecha_nacimiento": {
+   "$date": "2005-12-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020088",
+  "nombre": "Gaspar Marín",
+  "fecha_nacimiento": {
+   "$date": "2003-01-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 25,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020089",
+  "nombre": "Agustina Aravena",
+  "fecha_nacimiento": {
+   "$date": "2004-06-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 27,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020090",
+  "nombre": "César Garrido",
+  "fecha_nacimiento": {
+   "$date": "2005-02-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 29,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020091",
+  "nombre": "Laura Cortéz",
+  "fecha_nacimiento": {
+   "$date": "2002-05-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020092",
+  "nombre": "Cristian Poblete",
+  "fecha_nacimiento": {
+   "$date": "2004-03-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020093",
+  "nombre": "Eloísa Toro",
+  "fecha_nacimiento": {
+   "$date": "2003-09-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020094",
+  "nombre": "Bastián Venegas",
+  "fecha_nacimiento": {
+   "$date": "2005-08-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020095",
+  "nombre": "Violeta Godoy",
+  "fecha_nacimiento": {
+   "$date": "2004-12-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020096",
+  "nombre": "Adrián Zambrano",
+  "fecha_nacimiento": {
+   "$date": "2002-06-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020097",
+  "nombre": "Julieta Figueroa",
+  "fecha_nacimiento": {
+   "$date": "2005-11-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020098",
+  "nombre": "Marcelo Mena",
+  "fecha_nacimiento": {
+   "$date": "2003-07-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020099",
+  "nombre": "Mia Lagos",
+  "fecha_nacimiento": {
+   "$date": "2004-01-16T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 30
+   }
+  ]
+ },
+ {
+  "_id": "20221020100",
+  "nombre": "Esteban Olave",
+  "fecha_nacimiento": {
+   "$date": "2006-02-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020101",
+  "nombre": "Sofia Miranda",
+  "fecha_nacimiento": {
+   "$date": "2003-10-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020102",
+  "nombre": "Bruno Gatica",
+  "fecha_nacimiento": {
+   "$date": "2005-04-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020103",
+  "nombre": "Rocio Navarro",
+  "fecha_nacimiento": {
+   "$date": "2004-05-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 25,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020104",
+  "nombre": "Son Goku",
+  "fecha_nacimiento": {
+   "$date": "2004-09-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 27,
+    "cantidad_horas": 20
+   },
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 27
+   }
+  ]
+ },
+ {
+  "_id": "20221020105",
+  "nombre": "Vegeta",
+  "fecha_nacimiento": {
+   "$date": "2005-05-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 29,
+    "cantidad_horas": 6
+   },
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 30
+   }
+  ]
+ },
+ {
+  "_id": "20221020106",
+  "nombre": "Son Gohan",
+  "fecha_nacimiento": {
+   "$date": "2004-05-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020107",
+  "nombre": "Son Goten",
+  "fecha_nacimiento": {
+   "$date": "2006-08-26T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020108",
+  "nombre": "Trunks del futuro",
+  "fecha_nacimiento": {
+   "$date": "2005-06-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020109",
+  "nombre": "Bulma del futuro",
+  "fecha_nacimiento": {
+   "$date": "2002-08-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020110",
+  "nombre": "Krillin",
+  "fecha_nacimiento": {
+   "$date": "2003-10-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020111",
+  "nombre": "Piccolo Daemaku",
+  "fecha_nacimiento": {
+   "$date": "2001-04-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020112",
+  "nombre": "Yamcha",
+  "fecha_nacimiento": {
+   "$date": "2002-03-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020113",
+  "nombre": "Tenshinhan",
+  "fecha_nacimiento": {
+   "$date": "2002-09-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020114",
+  "nombre": "Chaoz",
+  "fecha_nacimiento": {
+   "$date": "2004-12-13T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020115",
+  "nombre": "Milk",
+  "fecha_nacimiento": {
+   "$date": "2003-11-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020116",
+  "nombre": "Videl Satán",
+  "fecha_nacimiento": {
+   "$date": "2004-04-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020117",
+  "nombre": "Mr. Satán",
+  "fecha_nacimiento": {
+   "$date": "2000-01-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020118",
+  "nombre": "Raditz",
+  "fecha_nacimiento": {
+   "$date": "2001-02-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020119",
+  "nombre": "Nappa",
+  "fecha_nacimiento": {
+   "$date": "2000-07-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020120",
+  "nombre": "Bardock",
+  "fecha_nacimiento": {
+   "$date": "2001-09-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020121",
+  "nombre": "Broly",
+  "fecha_nacimiento": {
+   "$date": "2004-01-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020122",
+  "nombre": "Freezer",
+  "fecha_nacimiento": {
+   "$date": "2002-05-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020123",
+  "nombre": "Cell",
+  "fecha_nacimiento": {
+   "$date": "2005-02-28T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020124",
+  "nombre": "Majin Buu",
+  "fecha_nacimiento": {
+   "$date": "2006-10-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 22
+   },
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020125",
+  "nombre": "Maestro Roshi",
+  "fecha_nacimiento": {
+   "$date": "2001-03-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020126",
+  "nombre": "Zarbon",
+  "fecha_nacimiento": {
+   "$date": "2003-06-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020127",
+  "nombre": "Dodoria",
+  "fecha_nacimiento": {
+   "$date": "2002-11-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020128",
+  "nombre": "Captain Ginyu",
+  "fecha_nacimiento": {
+   "$date": "2001-12-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 26,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020129",
+  "nombre": "Recoome",
+  "fecha_nacimiento": {
+   "$date": "2003-02-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020130",
+  "nombre": "Burter",
+  "fecha_nacimiento": {
+   "$date": "2004-07-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 30,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020131",
+  "nombre": "Jeice",
+  "fecha_nacimiento": {
+   "$date": "2004-08-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020132",
+  "nombre": "Guldo",
+  "fecha_nacimiento": {
+   "$date": "2005-09-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020133",
+  "nombre": "Android 16",
+  "fecha_nacimiento": {
+   "$date": "2003-05-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020134",
+  "nombre": "Android 17",
+  "fecha_nacimiento": {
+   "$date": "2004-03-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020135",
+  "nombre": "Android 18",
+  "fecha_nacimiento": {
+   "$date": "2004-03-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020136",
+  "nombre": "Android 19",
+  "fecha_nacimiento": {
+   "$date": "2005-01-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020137",
+  "nombre": "Dr. Gero",
+  "fecha_nacimiento": {
+   "$date": "2001-06-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020138",
+  "nombre": "Pan Son",
+  "fecha_nacimiento": {
+   "$date": "2006-12-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020139",
+  "nombre": "Uub",
+  "fecha_nacimiento": {
+   "$date": "2006-04-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020140",
+  "nombre": "Beerus Sama",
+  "fecha_nacimiento": {
+   "$date": "2001-01-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020141",
+  "nombre": "Whis",
+  "fecha_nacimiento": {
+   "$date": "2001-02-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020142",
+  "nombre": "Champa",
+  "fecha_nacimiento": {
+   "$date": "2002-04-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020143",
+  "nombre": "Vados",
+  "fecha_nacimiento": {
+   "$date": "2002-05-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 26,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020144",
+  "nombre": "Hit",
+  "fecha_nacimiento": {
+   "$date": "2001-07-28T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020145",
+  "nombre": "Jiren",
+  "fecha_nacimiento": {
+   "$date": "2002-08-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 30,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020146",
+  "nombre": "Toppo",
+  "fecha_nacimiento": {
+   "$date": "2002-09-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020147",
+  "nombre": "Dyspo",
+  "fecha_nacimiento": {
+   "$date": "2003-10-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020148",
+  "nombre": "Goku Black",
+  "fecha_nacimiento": {
+   "$date": "2004-11-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 17
+   }
+  ]
+ },
+ {
+  "_id": "20221020149",
+  "nombre": "Zamasu",
+  "fecha_nacimiento": {
+   "$date": "2003-03-23T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020150",
+  "nombre": "Cabba",
+  "fecha_nacimiento": {
+   "$date": "2005-02-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020151",
+  "nombre": "Caulifla",
+  "fecha_nacimiento": {
+   "$date": "2005-05-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020152",
+  "nombre": "Kale",
+  "fecha_nacimiento": {
+   "$date": "2005-06-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020153",
+  "nombre": "Yuji Itadori",
+  "fecha_nacimiento": {
+   "$date": "2004-03-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020154",
+  "nombre": "Megumi Fushiguro",
+  "fecha_nacimiento": {
+   "$date": "2004-12-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020155",
+  "nombre": "Nobara Kugisaki",
+  "fecha_nacimiento": {
+   "$date": "2004-08-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020156",
+  "nombre": "Satoru Gojo",
+  "fecha_nacimiento": {
+   "$date": "2001-12-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 16
+   },
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020157",
+  "nombre": "Suguru Geto",
+  "fecha_nacimiento": {
+   "$date": "2001-02-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020158",
+  "nombre": "Kento Nanami",
+  "fecha_nacimiento": {
+   "$date": "2001-07-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 25,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020159",
+  "nombre": "Maki Zenin",
+  "fecha_nacimiento": {
+   "$date": "2003-01-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 27,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020160",
+  "nombre": "Toge Inumaki",
+  "fecha_nacimiento": {
+   "$date": "2003-10-23T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 29,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020161",
+  "nombre": "Panda",
+  "fecha_nacimiento": {
+   "$date": "2003-03-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020162",
+  "nombre": "Yuta Okkotsu",
+  "fecha_nacimiento": {
+   "$date": "2003-03-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020163",
+  "nombre": "Aoi Todo",
+  "fecha_nacimiento": {
+   "$date": "2002-09-23T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020164",
+  "nombre": "Mai Zenin",
+  "fecha_nacimiento": {
+   "$date": "2003-01-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020165",
+  "nombre": "Kasumi Miwa",
+  "fecha_nacimiento": {
+   "$date": "2004-04-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020166",
+  "nombre": "Kokichi Muta",
+  "fecha_nacimiento": {
+   "$date": "2003-10-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020167",
+  "nombre": "Noritoshi Kamo",
+  "fecha_nacimiento": {
+   "$date": "2003-06-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020168",
+  "nombre": "Momo Nishimiya",
+  "fecha_nacimiento": {
+   "$date": "2003-07-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020169",
+  "nombre": "Utahime Iori",
+  "fecha_nacimiento": {
+   "$date": "2001-05-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020170",
+  "nombre": "Mei Mei",
+  "fecha_nacimiento": {
+   "$date": "2001-06-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020171",
+  "nombre": "Choso",
+  "fecha_nacimiento": {
+   "$date": "2002-01-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020172",
+  "nombre": "Mahito",
+  "fecha_nacimiento": {
+   "$date": "2005-04-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020173",
+  "nombre": "Jogo",
+  "fecha_nacimiento": {
+   "$date": "2002-02-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 26,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020174",
+  "nombre": "Hanami",
+  "fecha_nacimiento": {
+   "$date": "2002-03-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020175",
+  "nombre": "Dagon",
+  "fecha_nacimiento": {
+   "$date": "2003-04-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 30,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020176",
+  "nombre": "Ryomen Sukuna",
+  "fecha_nacimiento": {
+   "$date": "2000-05-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020177",
+  "nombre": "Toji Fushiguro",
+  "fecha_nacimiento": {
+   "$date": "2000-12-31T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020178",
+  "nombre": "Shoko Ieiri",
+  "fecha_nacimiento": {
+   "$date": "2001-11-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020179",
+  "nombre": "Masamichi Yaga",
+  "fecha_nacimiento": {
+   "$date": "2000-08-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020180",
+  "nombre": "Yoshinobu Gakuganji",
+  "fecha_nacimiento": {
+   "$date": "2000-02-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020181",
+  "nombre": "Naobito Zenin",
+  "fecha_nacimiento": {
+   "$date": "2000-01-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020182",
+  "nombre": "Naoya Zenin",
+  "fecha_nacimiento": {
+   "$date": "2002-10-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020183",
+  "nombre": "Hiromi Higuruma",
+  "fecha_nacimiento": {
+   "$date": "2001-09-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020184",
+  "nombre": "Hajime Kashimo",
+  "fecha_nacimiento": {
+   "$date": "2002-07-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020185",
+  "nombre": "Takako Uro",
+  "fecha_nacimiento": {
+   "$date": "2003-05-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020186",
+  "nombre": "Ryu Ishida",
+  "fecha_nacimiento": {
+   "$date": "2002-06-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020187",
+  "nombre": "Kenjaku",
+  "fecha_nacimiento": {
+   "$date": "2001-01-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020188",
+  "nombre": "Uraume",
+  "fecha_nacimiento": {
+   "$date": "2003-02-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 25,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020189",
+  "nombre": "Aang Avatar",
+  "fecha_nacimiento": {
+   "$date": "2006-02-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 27,
+    "cantidad_horas": 20
+   },
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020190",
+  "nombre": "Katara",
+  "fecha_nacimiento": {
+   "$date": "2004-11-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 29,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020191",
+  "nombre": "Sokka",
+  "fecha_nacimiento": {
+   "$date": "2003-06-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020192",
+  "nombre": "Toph Beifong",
+  "fecha_nacimiento": {
+   "$date": "2005-03-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020193",
+  "nombre": "Zuko Ozai",
+  "fecha_nacimiento": {
+   "$date": "2003-08-16T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020194",
+  "nombre": "Iroh Dragon",
+  "fecha_nacimiento": {
+   "$date": "2000-04-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 6
+   },
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020195",
+  "nombre": "Azula Ozai",
+  "fecha_nacimiento": {
+   "$date": "2004-10-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020196",
+  "nombre": "Ty Lee",
+  "fecha_nacimiento": {
+   "$date": "2004-12-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020197",
+  "nombre": "Mai",
+  "fecha_nacimiento": {
+   "$date": "2003-09-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020198",
+  "nombre": "Suki",
+  "fecha_nacimiento": {
+   "$date": "2003-07-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020199",
+  "nombre": "Ozai Firelord",
+  "fecha_nacimiento": {
+   "$date": "2000-02-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020200",
+  "nombre": "Roku Avatar",
+  "fecha_nacimiento": {
+   "$date": "2001-03-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020201",
+  "nombre": "Kyoshi Avatar",
+  "fecha_nacimiento": {
+   "$date": "2001-07-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020202",
+  "nombre": "Kuruk Avatar",
+  "fecha_nacimiento": {
+   "$date": "2002-05-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020203",
+  "nombre": "Yangchen Avatar",
+  "fecha_nacimiento": {
+   "$date": "2002-06-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020204",
+  "nombre": "Wan Avatar",
+  "fecha_nacimiento": {
+   "$date": "2000-11-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020205",
+  "nombre": "Bumi King",
+  "fecha_nacimiento": {
+   "$date": "2001-01-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020206",
+  "nombre": "Pakku Master",
+  "fecha_nacimiento": {
+   "$date": "2000-09-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020207",
+  "nombre": "Piandao Master",
+  "fecha_nacimiento": {
+   "$date": "2001-10-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020208",
+  "nombre": "Jeong Jeong",
+  "fecha_nacimiento": {
+   "$date": "2000-08-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020209",
+  "nombre": "Zhao Admiral",
+  "fecha_nacimiento": {
+   "$date": "2002-04-13T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020210",
+  "nombre": "Long Feng",
+  "fecha_nacimiento": {
+   "$date": "2001-05-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020211",
+  "nombre": "Jet Freedom",
+  "fecha_nacimiento": {
+   "$date": "2003-11-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020212",
+  "nombre": "Smellerbee",
+  "fecha_nacimiento": {
+   "$date": "2004-03-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020213",
+  "nombre": "Longshot",
+  "fecha_nacimiento": {
+   "$date": "2003-12-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 26,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020214",
+  "nombre": "The Boulder",
+  "fecha_nacimiento": {
+   "$date": "2002-02-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020215",
+  "nombre": "Combustion Man",
+  "fecha_nacimiento": {
+   "$date": "2001-07-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 30,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020216",
+  "nombre": "Hama Puppet",
+  "fecha_nacimiento": {
+   "$date": "2001-01-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020217",
+  "nombre": "Hakoda Chief",
+  "fecha_nacimiento": {
+   "$date": "2000-06-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020218",
+  "nombre": "Kya Water",
+  "fecha_nacimiento": {
+   "$date": "2001-11-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020219",
+  "nombre": "Kanna GranGran",
+  "fecha_nacimiento": {
+   "$date": "2000-10-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020220",
+  "nombre": "Yue Princess",
+  "fecha_nacimiento": {
+   "$date": "2004-02-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020221",
+  "nombre": "Arnook Chief",
+  "fecha_nacimiento": {
+   "$date": "2000-03-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020222",
+  "nombre": "Appa",
+  "fecha_nacimiento": {
+   "$date": "2005-05-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020223",
+  "nombre": "Momo",
+  "fecha_nacimiento": {
+   "$date": "2006-06-06T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 3
+   }
+  ]
+ },
+ {
+  "_id": "20221020224",
+  "nombre": "Saitama",
+  "fecha_nacimiento": {
+   "$date": "2001-05-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 10
+   },
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020225",
+  "nombre": "Genos",
+  "fecha_nacimiento": {
+   "$date": "2005-02-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020226",
+  "nombre": "Tatsumaki Tornado",
+  "fecha_nacimiento": {
+   "$date": "2002-04-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020227",
+  "nombre": "Fubuki Blizzard",
+  "fecha_nacimiento": {
+   "$date": "2003-09-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020228",
+  "nombre": "Bang Silverfang",
+  "fecha_nacimiento": {
+   "$date": "2000-01-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020229",
+  "nombre": "Garou Monster",
+  "fecha_nacimiento": {
+   "$date": "2004-06-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020230",
+  "nombre": "King",
+  "fecha_nacimiento": {
+   "$date": "2001-03-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020231",
+  "nombre": "Atomic Samurai",
+  "fecha_nacimiento": {
+   "$date": "2001-11-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020232",
+  "nombre": "Child Emperor",
+  "fecha_nacimiento": {
+   "$date": "2006-10-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 25,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020233",
+  "nombre": "Metal Knight",
+  "fecha_nacimiento": {
+   "$date": "2000-04-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 27,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020234",
+  "nombre": "Zombieman",
+  "fecha_nacimiento": {
+   "$date": "2002-07-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 29,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020235",
+  "nombre": "Drive Knight",
+  "fecha_nacimiento": {
+   "$date": "2002-12-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020236",
+  "nombre": "Pig God",
+  "fecha_nacimiento": {
+   "$date": "2001-08-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 28
+   }
+  ]
+ },
+ {
+  "_id": "20221020237",
+  "nombre": "Superalloy Darkshine",
+  "fecha_nacimiento": {
+   "$date": "2002-02-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020238",
+  "nombre": "Watchdog Man",
+  "fecha_nacimiento": {
+   "$date": "2003-05-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020239",
+  "nombre": "Flashy Flash",
+  "fecha_nacimiento": {
+   "$date": "2003-04-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020240",
+  "nombre": "Tanktop Master",
+  "fecha_nacimiento": {
+   "$date": "2002-01-26T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020241",
+  "nombre": "Metal Bat",
+  "fecha_nacimiento": {
+   "$date": "2004-12-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020242",
+  "nombre": "PuriPuri Prisoner",
+  "fecha_nacimiento": {
+   "$date": "2001-04-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020243",
+  "nombre": "Sweet Mask",
+  "fecha_nacimiento": {
+   "$date": "2002-10-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020244",
+  "nombre": "Sonic Speed",
+  "fecha_nacimiento": {
+   "$date": "2003-11-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020245",
+  "nombre": "Mumen Rider",
+  "fecha_nacimiento": {
+   "$date": "2004-02-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020246",
+  "nombre": "Stinger",
+  "fecha_nacimiento": {
+   "$date": "2004-08-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020247",
+  "nombre": "Lightning Max",
+  "fecha_nacimiento": {
+   "$date": "2004-07-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020248",
+  "nombre": "Smile Man",
+  "fecha_nacimiento": {
+   "$date": "2003-06-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020249",
+  "nombre": "Spring Mustachio",
+  "fecha_nacimiento": {
+   "$date": "2002-05-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020250",
+  "nombre": "Golden Ball",
+  "fecha_nacimiento": {
+   "$date": "2002-03-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 26,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020251",
+  "nombre": "Sneck Bite",
+  "fecha_nacimiento": {
+   "$date": "2001-09-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 4
+   }
+  ]
+ },
+ {
+  "_id": "20221020252",
+  "nombre": "Crablante",
+  "fecha_nacimiento": {
+   "$date": "2002-10-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 30,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020253",
+  "nombre": "Deep Sea King",
+  "fecha_nacimiento": {
+   "$date": "2002-06-06T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 17
+   }
+  ]
+ },
+ {
+  "_id": "20221020254",
+  "nombre": "Boros Lord",
+  "fecha_nacimiento": {
+   "$date": "2001-07-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020255",
+  "nombre": "Orochi Monster",
+  "fecha_nacimiento": {
+   "$date": "2000-08-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020256",
+  "nombre": "Gabriel Garcia Marquez",
+  "fecha_nacimiento": {
+   "$date": "2003-02-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020257",
+  "nombre": "Shakira",
+  "fecha_nacimiento": {
+   "$date": "2003-04-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020258",
+  "nombre": "Reykon",
+  "fecha_nacimiento": {
+   "$date": "2002-09-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020259",
+  "nombre": "Maluma",
+  "fecha_nacimiento": {
+   "$date": "2001-11-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020260",
+  "nombre": "Ash Ketchum",
+  "fecha_nacimiento": {
+   "$date": "2005-05-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 28
+   },
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020261",
+  "nombre": "Gary Oak",
+  "fecha_nacimiento": {
+   "$date": "2005-04-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020262",
+  "nombre": "Red Satoshi",
+  "fecha_nacimiento": {
+   "$date": "2002-02-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020263",
+  "nombre": "Blue Shigeru",
+  "fecha_nacimiento": {
+   "$date": "2002-03-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020264",
+  "nombre": "Green Leaf",
+  "fecha_nacimiento": {
+   "$date": "2003-06-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020265",
+  "nombre": "Ethan Gold",
+  "fecha_nacimiento": {
+   "$date": "2004-11-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020266",
+  "nombre": "Lyra Crystal",
+  "fecha_nacimiento": {
+   "$date": "2005-01-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020267",
+  "nombre": "Silver Rocket",
+  "fecha_nacimiento": {
+   "$date": "2004-12-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020268",
+  "nombre": "Brendan Ruby",
+  "fecha_nacimiento": {
+   "$date": "2004-07-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020269",
+  "nombre": "May Sapphire",
+  "fecha_nacimiento": {
+   "$date": "2005-08-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020270",
+  "nombre": "Wally Emerald",
+  "fecha_nacimiento": {
+   "$date": "2006-09-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020271",
+  "nombre": "Lucas Diamond",
+  "fecha_nacimiento": {
+   "$date": "2004-03-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020272",
+  "nombre": "Dawn Platinum",
+  "fecha_nacimiento": {
+   "$date": "2005-10-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020273",
+  "nombre": "Barry Pearl",
+  "fecha_nacimiento": {
+   "$date": "2005-02-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020274",
+  "nombre": "Hilbert Black",
+  "fecha_nacimiento": {
+   "$date": "2003-04-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020275",
+  "nombre": "Hilda White",
+  "fecha_nacimiento": {
+   "$date": "2003-05-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020276",
+  "nombre": "Nate BlackTwo",
+  "fecha_nacimiento": {
+   "$date": "2004-09-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020277",
+  "nombre": "Rosa WhiteTwo",
+  "fecha_nacimiento": {
+   "$date": "2005-06-23T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020278",
+  "nombre": "Hugh Rival",
+  "fecha_nacimiento": {
+   "$date": "2004-01-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020279",
+  "nombre": "Calem X",
+  "fecha_nacimiento": {
+   "$date": "2003-10-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020280",
+  "nombre": "Serena Y",
+  "fecha_nacimiento": {
+   "$date": "2004-12-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020281",
+  "nombre": "Elio Sun",
+  "fecha_nacimiento": {
+   "$date": "2005-11-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020282",
+  "nombre": "Selene Moon",
+  "fecha_nacimiento": {
+   "$date": "2005-07-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020283",
+  "nombre": "Hau Alola",
+  "fecha_nacimiento": {
+   "$date": "2006-01-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020284",
+  "nombre": "Gladion Aether",
+  "fecha_nacimiento": {
+   "$date": "2004-02-28T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020285",
+  "nombre": "Victor Sword",
+  "fecha_nacimiento": {
+   "$date": "2004-05-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020286",
+  "nombre": "Gloria Shield",
+  "fecha_nacimiento": {
+   "$date": "2005-03-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020287",
+  "nombre": "Hop Galar",
+  "fecha_nacimiento": {
+   "$date": "2005-08-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020288",
+  "nombre": "Bede Fairy",
+  "fecha_nacimiento": {
+   "$date": "2004-10-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020289",
+  "nombre": "Marnie Spikemuth",
+  "fecha_nacimiento": {
+   "$date": "2005-02-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020290",
+  "nombre": "Florian Scarlet",
+  "fecha_nacimiento": {
+   "$date": "2006-03-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020291",
+  "nombre": "Juliana Violet",
+  "fecha_nacimiento": {
+   "$date": "2006-07-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020292",
+  "nombre": "Nemona Paldea",
+  "fecha_nacimiento": {
+   "$date": "2004-04-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020293",
+  "nombre": "Arven Academy",
+  "fecha_nacimiento": {
+   "$date": "2003-11-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 17
+   }
+  ]
+ },
+ {
+  "_id": "20221020294",
+  "nombre": "Penny Star",
+  "fecha_nacimiento": {
+   "$date": "2005-09-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020295",
+  "nombre": "Profesor Oak",
+  "fecha_nacimiento": {
+   "$date": "2000-01-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020296",
+  "nombre": "Profesor Elm",
+  "fecha_nacimiento": {
+   "$date": "2001-06-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020297",
+  "nombre": "Profesor Birch",
+  "fecha_nacimiento": {
+   "$date": "2001-04-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020298",
+  "nombre": "Profesor Rowan",
+  "fecha_nacimiento": {
+   "$date": "2000-03-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020299",
+  "nombre": "Profesor Juniper",
+  "fecha_nacimiento": {
+   "$date": "2002-12-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020300",
+  "nombre": "Profesor Sycamore",
+  "fecha_nacimiento": {
+   "$date": "2001-08-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 11,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020301",
+  "nombre": "Profesor Kukui",
+  "fecha_nacimiento": {
+   "$date": "2001-02-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020302",
+  "nombre": "Profesor Magnolia",
+  "fecha_nacimiento": {
+   "$date": "2000-05-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020303",
+  "nombre": "Profesor Sada",
+  "fecha_nacimiento": {
+   "$date": "2001-09-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020304",
+  "nombre": "Profesor Turo",
+  "fecha_nacimiento": {
+   "$date": "2001-10-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020305",
+  "nombre": "Lance Dragon",
+  "fecha_nacimiento": {
+   "$date": "2001-07-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020306",
+  "nombre": "Steven Stone",
+  "fecha_nacimiento": {
+   "$date": "2002-05-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020307",
+  "nombre": "Wallace Water",
+  "fecha_nacimiento": {
+   "$date": "2002-11-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020308",
+  "nombre": "Cynthia Sinnoh",
+  "fecha_nacimiento": {
+   "$date": "2001-10-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020309",
+  "nombre": "Alder Unova",
+  "fecha_nacimiento": {
+   "$date": "2000-08-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020310",
+  "nombre": "Iris Dragon",
+  "fecha_nacimiento": {
+   "$date": "2006-06-06T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020311",
+  "nombre": "Diantha Kalos",
+  "fecha_nacimiento": {
+   "$date": "2002-04-16T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020312",
+  "nombre": "Leon Galar",
+  "fecha_nacimiento": {
+   "$date": "2002-12-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 21
+   }
+  ]
+ },
+ {
+  "_id": "20221020313",
+  "nombre": "Geeta Paldea",
+  "fecha_nacimiento": {
+   "$date": "2001-01-31T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020314",
+  "nombre": "Bulbasaur",
+  "fecha_nacimiento": {
+   "$date": "2005-01-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020315",
+  "nombre": "Ivysaur",
+  "fecha_nacimiento": {
+   "$date": "2004-02-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020316",
+  "nombre": "Venusaur",
+  "fecha_nacimiento": {
+   "$date": "2003-05-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020317",
+  "nombre": "Charmander",
+  "fecha_nacimiento": {
+   "$date": "2005-03-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020318",
+  "nombre": "Charmeleon",
+  "fecha_nacimiento": {
+   "$date": "2004-06-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020319",
+  "nombre": "Charizard",
+  "fecha_nacimiento": {
+   "$date": "2003-10-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020320",
+  "nombre": "Squirtle",
+  "fecha_nacimiento": {
+   "$date": "2005-04-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020321",
+  "nombre": "Wartortle",
+  "fecha_nacimiento": {
+   "$date": "2004-07-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020322",
+  "nombre": "Blastoise",
+  "fecha_nacimiento": {
+   "$date": "2003-09-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020323",
+  "nombre": "Caterpie",
+  "fecha_nacimiento": {
+   "$date": "2006-05-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020324",
+  "nombre": "Metapod",
+  "fecha_nacimiento": {
+   "$date": "2006-05-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 1,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020325",
+  "nombre": "Butterfree",
+  "fecha_nacimiento": {
+   "$date": "2005-08-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020326",
+  "nombre": "Weedle",
+  "fecha_nacimiento": {
+   "$date": "2006-06-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020327",
+  "nombre": "Kakuna",
+  "fecha_nacimiento": {
+   "$date": "2006-06-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020328",
+  "nombre": "Beedrill",
+  "fecha_nacimiento": {
+   "$date": "2005-09-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020329",
+  "nombre": "Pidgey",
+  "fecha_nacimiento": {
+   "$date": "2006-02-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 26
+   }
+  ]
+ },
+ {
+  "_id": "20221020330",
+  "nombre": "Pidgeotto",
+  "fecha_nacimiento": {
+   "$date": "2005-04-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020331",
+  "nombre": "Pidgeot",
+  "fecha_nacimiento": {
+   "$date": "2004-11-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 28
+   }
+  ]
+ },
+ {
+  "_id": "20221020332",
+  "nombre": "Rattata",
+  "fecha_nacimiento": {
+   "$date": "2006-01-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020333",
+  "nombre": "Raticate",
+  "fecha_nacimiento": {
+   "$date": "2005-03-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020334",
+  "nombre": "Spearow",
+  "fecha_nacimiento": {
+   "$date": "2006-03-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020335",
+  "nombre": "Fearow",
+  "fecha_nacimiento": {
+   "$date": "2004-08-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 21
+   }
+  ]
+ },
+ {
+  "_id": "20221020336",
+  "nombre": "Ekans",
+  "fecha_nacimiento": {
+   "$date": "2006-02-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020337",
+  "nombre": "Arbok",
+  "fecha_nacimiento": {
+   "$date": "2004-05-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020338",
+  "nombre": "Pikachu",
+  "fecha_nacimiento": {
+   "$date": "2005-02-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 37
+   }
+  ]
+ },
+ {
+  "_id": "20221020339",
+  "nombre": "Raichu",
+  "fecha_nacimiento": {
+   "$date": "2003-12-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020340",
+  "nombre": "Sandshrew",
+  "fecha_nacimiento": {
+   "$date": "2005-06-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020341",
+  "nombre": "Sandslash",
+  "fecha_nacimiento": {
+   "$date": "2004-09-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020342",
+  "nombre": "Nidoran",
+  "fecha_nacimiento": {
+   "$date": "2006-04-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020343",
+  "nombre": "Nidorina",
+  "fecha_nacimiento": {
+   "$date": "2005-07-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020344",
+  "nombre": "Nidoqueen",
+  "fecha_nacimiento": {
+   "$date": "2003-11-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020345",
+  "nombre": "Nidoran",
+  "fecha_nacimiento": {
+   "$date": "2006-04-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020346",
+  "nombre": "Nidorino",
+  "fecha_nacimiento": {
+   "$date": "2005-07-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020347",
+  "nombre": "Nidoking",
+  "fecha_nacimiento": {
+   "$date": "2003-11-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020348",
+  "nombre": "Clefairy",
+  "fecha_nacimiento": {
+   "$date": "2005-10-31T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020349",
+  "nombre": "Clefable",
+  "fecha_nacimiento": {
+   "$date": "2004-01-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020350",
+  "nombre": "Vulpix",
+  "fecha_nacimiento": {
+   "$date": "2005-08-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020351",
+  "nombre": "Ninetales",
+  "fecha_nacimiento": {
+   "$date": "2003-05-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020352",
+  "nombre": "Jigglypuff",
+  "fecha_nacimiento": {
+   "$date": "2005-12-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020353",
+  "nombre": "Wigglytuff",
+  "fecha_nacimiento": {
+   "$date": "2004-04-13T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020354",
+  "nombre": "Zubat",
+  "fecha_nacimiento": {
+   "$date": "2006-07-07T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020355",
+  "nombre": "Golbat",
+  "fecha_nacimiento": {
+   "$date": "2005-02-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020356",
+  "nombre": "Oddish",
+  "fecha_nacimiento": {
+   "$date": "2006-03-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020357",
+  "nombre": "Gloom",
+  "fecha_nacimiento": {
+   "$date": "2005-05-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020358",
+  "nombre": "Vileplume",
+  "fecha_nacimiento": {
+   "$date": "2004-09-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020359",
+  "nombre": "Paras",
+  "fecha_nacimiento": {
+   "$date": "2006-01-28T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020360",
+  "nombre": "Parasect",
+  "fecha_nacimiento": {
+   "$date": "2004-10-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020361",
+  "nombre": "Venonat",
+  "fecha_nacimiento": {
+   "$date": "2005-11-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020362",
+  "nombre": "Venomoth",
+  "fecha_nacimiento": {
+   "$date": "2004-03-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020363",
+  "nombre": "Diglett",
+  "fecha_nacimiento": {
+   "$date": "2006-08-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020364",
+  "nombre": "Dugtrio",
+  "fecha_nacimiento": {
+   "$date": "2005-02-28T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020365",
+  "nombre": "Meowth",
+  "fecha_nacimiento": {
+   "$date": "2005-06-06T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020366",
+  "nombre": "Persian",
+  "fecha_nacimiento": {
+   "$date": "2004-01-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020367",
+  "nombre": "Psyduck",
+  "fecha_nacimiento": {
+   "$date": "2005-09-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020368",
+  "nombre": "Golduck",
+  "fecha_nacimiento": {
+   "$date": "2004-05-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020369",
+  "nombre": "Mankey",
+  "fecha_nacimiento": {
+   "$date": "2005-10-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020370",
+  "nombre": "Primeape",
+  "fecha_nacimiento": {
+   "$date": "2004-04-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020371",
+  "nombre": "Growlithe",
+  "fecha_nacimiento": {
+   "$date": "2005-11-23T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020372",
+  "nombre": "Arcanine",
+  "fecha_nacimiento": {
+   "$date": "2003-01-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020373",
+  "nombre": "Poliwag",
+  "fecha_nacimiento": {
+   "$date": "2006-04-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020374",
+  "nombre": "Poliwhirl",
+  "fecha_nacimiento": {
+   "$date": "2005-07-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020375",
+  "nombre": "Poliwrath",
+  "fecha_nacimiento": {
+   "$date": "2004-02-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020376",
+  "nombre": "Abra",
+  "fecha_nacimiento": {
+   "$date": "2005-12-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020377",
+  "nombre": "Kadabra",
+  "fecha_nacimiento": {
+   "$date": "2004-08-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020378",
+  "nombre": "Alakazam",
+  "fecha_nacimiento": {
+   "$date": "2003-06-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020379",
+  "nombre": "Machop",
+  "fecha_nacimiento": {
+   "$date": "2005-09-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020380",
+  "nombre": "Machoke",
+  "fecha_nacimiento": {
+   "$date": "2004-05-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020381",
+  "nombre": "Machamp",
+  "fecha_nacimiento": {
+   "$date": "2003-02-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 28
+   }
+  ]
+ },
+ {
+  "_id": "20221020382",
+  "nombre": "Bellsprout",
+  "fecha_nacimiento": {
+   "$date": "2006-05-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020383",
+  "nombre": "Weepinbell",
+  "fecha_nacimiento": {
+   "$date": "2005-08-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020384",
+  "nombre": "Victreebel",
+  "fecha_nacimiento": {
+   "$date": "2004-03-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020385",
+  "nombre": "Tentacool",
+  "fecha_nacimiento": {
+   "$date": "2005-07-16T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020386",
+  "nombre": "Tentacruel",
+  "fecha_nacimiento": {
+   "$date": "2004-01-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 17
+   }
+  ]
+ },
+ {
+  "_id": "20221020387",
+  "nombre": "Geodude",
+  "fecha_nacimiento": {
+   "$date": "2005-11-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020388",
+  "nombre": "Graveler",
+  "fecha_nacimiento": {
+   "$date": "2004-06-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020389",
+  "nombre": "Golem",
+  "fecha_nacimiento": {
+   "$date": "2003-04-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020390",
+  "nombre": "Ponyta",
+  "fecha_nacimiento": {
+   "$date": "2005-08-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020391",
+  "nombre": "Rapidash",
+  "fecha_nacimiento": {
+   "$date": "2003-10-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020392",
+  "nombre": "Slowpoke",
+  "fecha_nacimiento": {
+   "$date": "2005-09-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 30
+   }
+  ]
+ },
+ {
+  "_id": "20221020393",
+  "nombre": "Slowbro",
+  "fecha_nacimiento": {
+   "$date": "2004-03-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020394",
+  "nombre": "Magnemite",
+  "fecha_nacimiento": {
+   "$date": "2005-12-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020395",
+  "nombre": "Magneton",
+  "fecha_nacimiento": {
+   "$date": "2004-07-13T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020396",
+  "nombre": "Farfetchd",
+  "fecha_nacimiento": {
+   "$date": "2004-02-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020397",
+  "nombre": "Doduo",
+  "fecha_nacimiento": {
+   "$date": "2005-05-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020398",
+  "nombre": "Dodrio",
+  "fecha_nacimiento": {
+   "$date": "2004-09-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020399",
+  "nombre": "Seel",
+  "fecha_nacimiento": {
+   "$date": "2005-10-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020400",
+  "nombre": "Dewgong",
+  "fecha_nacimiento": {
+   "$date": "2004-06-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 28,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020401",
+  "nombre": "Grimer",
+  "fecha_nacimiento": {
+   "$date": "2005-11-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 6
+   }
+  ]
+ },
+ {
+  "_id": "20221020402",
+  "nombre": "Muk",
+  "fecha_nacimiento": {
+   "$date": "2004-01-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020403",
+  "nombre": "Shellder",
+  "fecha_nacimiento": {
+   "$date": "2005-04-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020404",
+  "nombre": "Cloyster",
+  "fecha_nacimiento": {
+   "$date": "2003-12-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020405",
+  "nombre": "Gastly",
+  "fecha_nacimiento": {
+   "$date": "2005-10-31T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020406",
+  "nombre": "Haunter",
+  "fecha_nacimiento": {
+   "$date": "2004-10-31T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020407",
+  "nombre": "Gengar",
+  "fecha_nacimiento": {
+   "$date": "2003-10-31T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 12,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020408",
+  "nombre": "Onix",
+  "fecha_nacimiento": {
+   "$date": "2003-08-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020409",
+  "nombre": "Drowzee",
+  "fecha_nacimiento": {
+   "$date": "2005-03-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020410",
+  "nombre": "Hypno",
+  "fecha_nacimiento": {
+   "$date": "2004-02-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020411",
+  "nombre": "Krabby",
+  "fecha_nacimiento": {
+   "$date": "2005-07-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020412",
+  "nombre": "Kingler",
+  "fecha_nacimiento": {
+   "$date": "2004-05-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020413",
+  "nombre": "Voltorb",
+  "fecha_nacimiento": {
+   "$date": "2005-06-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020414",
+  "nombre": "Electrode",
+  "fecha_nacimiento": {
+   "$date": "2004-01-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020415",
+  "nombre": "Exeggcute",
+  "fecha_nacimiento": {
+   "$date": "2005-09-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020416",
+  "nombre": "Exeggutor",
+  "fecha_nacimiento": {
+   "$date": "2003-11-15T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020417",
+  "nombre": "Cubone",
+  "fecha_nacimiento": {
+   "$date": "2005-04-09T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020418",
+  "nombre": "Marowak",
+  "fecha_nacimiento": {
+   "$date": "2004-02-27T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020419",
+  "nombre": "Hitmonlee",
+  "fecha_nacimiento": {
+   "$date": "2004-07-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020420",
+  "nombre": "Hitmonchan",
+  "fecha_nacimiento": {
+   "$date": "2004-07-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 21
+   }
+  ]
+ },
+ {
+  "_id": "20221020421",
+  "nombre": "Lickitung",
+  "fecha_nacimiento": {
+   "$date": "2005-01-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020422",
+  "nombre": "Koffing",
+  "fecha_nacimiento": {
+   "$date": "2005-11-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 7
+   }
+  ]
+ },
+ {
+  "_id": "20221020423",
+  "nombre": "Weezing",
+  "fecha_nacimiento": {
+   "$date": "2004-03-18T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 23,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020424",
+  "nombre": "Rhyhorn",
+  "fecha_nacimiento": {
+   "$date": "2005-02-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020425",
+  "nombre": "Rhydon",
+  "fecha_nacimiento": {
+   "$date": "2003-06-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 3,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020426",
+  "nombre": "Chansey",
+  "fecha_nacimiento": {
+   "$date": "2004-12-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 10,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020427",
+  "nombre": "Tangela",
+  "fecha_nacimiento": {
+   "$date": "2005-05-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 13,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020428",
+  "nombre": "Kangaskhan",
+  "fecha_nacimiento": {
+   "$date": "2003-08-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 2,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020429",
+  "nombre": "Horsea",
+  "fecha_nacimiento": {
+   "$date": "2006-03-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020430",
+  "nombre": "Seadra",
+  "fecha_nacimiento": {
+   "$date": "2004-10-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 17
+   }
+  ]
+ },
+ {
+  "_id": "20221020431",
+  "nombre": "Goldeen",
+  "fecha_nacimiento": {
+   "$date": "2005-06-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020432",
+  "nombre": "Seaking",
+  "fecha_nacimiento": {
+   "$date": "2004-09-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020433",
+  "nombre": "Staryu",
+  "fecha_nacimiento": {
+   "$date": "2005-07-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020434",
+  "nombre": "Starmie",
+  "fecha_nacimiento": {
+   "$date": "2004-04-28T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 9,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020435",
+  "nombre": "MrMime",
+  "fecha_nacimiento": {
+   "$date": "2003-03-13T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020436",
+  "nombre": "Scyther",
+  "fecha_nacimiento": {
+   "$date": "2004-09-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020437",
+  "nombre": "Jynx",
+  "fecha_nacimiento": {
+   "$date": "2004-01-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020438",
+  "nombre": "Electabuzz",
+  "fecha_nacimiento": {
+   "$date": "2003-11-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 8,
+    "cantidad_horas": 17
+   }
+  ]
+ },
+ {
+  "_id": "20221020439",
+  "nombre": "Magmar",
+  "fecha_nacimiento": {
+   "$date": "2003-12-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020440",
+  "nombre": "Pinsir",
+  "fecha_nacimiento": {
+   "$date": "2004-05-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020441",
+  "nombre": "Tauros",
+  "fecha_nacimiento": {
+   "$date": "2003-07-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 13
+   }
+  ]
+ },
+ {
+  "_id": "20221020442",
+  "nombre": "Magikarp",
+  "fecha_nacimiento": {
+   "$date": "2006-04-01T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 5
+   }
+  ]
+ },
+ {
+  "_id": "20221020443",
+  "nombre": "Gyarados",
+  "fecha_nacimiento": {
+   "$date": "2003-08-08T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020444",
+  "nombre": "Lapras",
+  "fecha_nacimiento": {
+   "$date": "2002-07-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020445",
+  "nombre": "Ditto",
+  "fecha_nacimiento": {
+   "$date": "2005-03-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 21,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020446",
+  "nombre": "Eevee",
+  "fecha_nacimiento": {
+   "$date": "2005-08-16T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020447",
+  "nombre": "Vaporeon",
+  "fecha_nacimiento": {
+   "$date": "2004-06-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020448",
+  "nombre": "Jolteon",
+  "fecha_nacimiento": {
+   "$date": "2004-06-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020449",
+  "nombre": "Flareon",
+  "fecha_nacimiento": {
+   "$date": "2004-06-11T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020450",
+  "nombre": "Porygon",
+  "fecha_nacimiento": {
+   "$date": "2005-02-10T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 18,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020451",
+  "nombre": "Omanyte",
+  "fecha_nacimiento": {
+   "$date": "2004-12-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 9
+   }
+  ]
+ },
+ {
+  "_id": "20221020452",
+  "nombre": "Omastar",
+  "fecha_nacimiento": {
+   "$date": "2003-05-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020453",
+  "nombre": "Kabuto",
+  "fecha_nacimiento": {
+   "$date": "2004-12-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 8
+   }
+  ]
+ },
+ {
+  "_id": "20221020454",
+  "nombre": "Kabutops",
+  "fecha_nacimiento": {
+   "$date": "2003-05-03T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020455",
+  "nombre": "Aerodactyl",
+  "fecha_nacimiento": {
+   "$date": "2002-10-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020456",
+  "nombre": "Snorlax",
+  "fecha_nacimiento": {
+   "$date": "2002-04-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 35
+   }
+  ]
+ },
+ {
+  "_id": "20221020457",
+  "nombre": "Articuno",
+  "fecha_nacimiento": {
+   "$date": "2001-02-20T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020458",
+  "nombre": "Zapdos",
+  "fecha_nacimiento": {
+   "$date": "2001-02-21T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 21
+   }
+  ]
+ },
+ {
+  "_id": "20221020459",
+  "nombre": "Moltres",
+  "fecha_nacimiento": {
+   "$date": "2001-02-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020460",
+  "nombre": "Dratini",
+  "fecha_nacimiento": {
+   "$date": "2005-09-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 10
+   }
+  ]
+ },
+ {
+  "_id": "20221020461",
+  "nombre": "Dragonair",
+  "fecha_nacimiento": {
+   "$date": "2004-11-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 22,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020462",
+  "nombre": "Dragonite",
+  "fecha_nacimiento": {
+   "$date": "2003-08-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020463",
+  "nombre": "Mewtwo",
+  "fecha_nacimiento": {
+   "$date": "2001-02-06T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020464",
+  "nombre": "Mew",
+  "fecha_nacimiento": {
+   "$date": "2005-12-25T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 17,
+    "cantidad_horas": 30
+   }
+  ]
+ },
+ {
+  "_id": "20221020465",
+  "nombre": "Power Ranger Rojo Samurai",
+  "fecha_nacimiento": {
+   "$date": "2004-09-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 25
+   }
+  ]
+ },
+ {
+  "_id": "20221020466",
+  "nombre": "Power Ranger Azul Samurai",
+  "fecha_nacimiento": {
+   "$date": "2004-10-05T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 4,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020467",
+  "nombre": "Power Ranger Verde Samurai",
+  "fecha_nacimiento": {
+   "$date": "2004-11-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 18
+   }
+  ]
+ },
+ {
+  "_id": "20221020468",
+  "nombre": "Power Ranger Amarillo Samurai",
+  "fecha_nacimiento": {
+   "$date": "2005-01-22T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 20
+   }
+  ]
+ },
+ {
+  "_id": "20221020469",
+  "nombre": "Power Ranger Rosa Samurai",
+  "fecha_nacimiento": {
+   "$date": "2005-02-17T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 15
+   }
+  ]
+ },
+ {
+  "_id": "20221020470",
+  "nombre": "Power Ranger Dorado Samurai",
+  "fecha_nacimiento": {
+   "$date": "2004-03-30T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 24
+   }
+  ]
+ },
+ {
+  "_id": "20221020471",
+  "nombre": "Wisin",
+  "fecha_nacimiento": {
+   "$date": "1978-12-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 16,
+    "cantidad_horas": 35
+   }
+  ]
+ },
+ {
+  "_id": "20221020472",
+  "nombre": "Yandel",
+  "fecha_nacimiento": {
+   "$date": "1977-01-14T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 22
+   }
+  ]
+ },
+ {
+  "_id": "20221020473",
+  "nombre": "Dalmata",
+  "fecha_nacimiento": {
+   "$date": "1980-02-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 5,
+    "cantidad_horas": 14
+   }
+  ]
+ },
+ {
+  "_id": "20221020474",
+  "nombre": "Paulo Londra",
+  "fecha_nacimiento": {
+   "$date": "1998-04-12T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 20,
+    "cantidad_horas": 16
+   }
+  ]
+ },
+ {
+  "_id": "20221020475",
+  "nombre": "Gustavo Petro",
+  "fecha_nacimiento": {
+   "$date": "1960-04-19T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 19,
+    "cantidad_horas": 38
+   }
+  ]
+ },
+ {
+  "_id": "20221020476",
+  "nombre": "Simon Bolivar",
+  "fecha_nacimiento": {
+   "$date": "1783-07-24T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 24,
+    "cantidad_horas": 12
+   }
+  ]
+ },
+ {
+  "_id": "20221020477",
+  "nombre": "Jorge Eliecer Gaitan",
+  "fecha_nacimiento": {
+   "$date": "1903-01-23T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 14,
+    "cantidad_horas": 19
+   }
+  ]
+ },
+ {
+  "_id": "20221020478",
+  "nombre": "Francisco de Paula Santander",
+  "fecha_nacimiento": {
+   "$date": "1792-04-02T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 7,
+    "cantidad_horas": 23
+   }
+  ]
+ },
+ {
+  "_id": "20221020479",
+  "nombre": "Francisco Jose de Caldas",
+  "fecha_nacimiento": {
+   "$date": "1768-10-04T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 15,
+    "cantidad_horas": 11
+   }
+  ]
+ },
+ {
+  "_id": "20221020480",
+  "nombre": "Jorge Baron",
+  "fecha_nacimiento": {
+   "$date": "1948-06-29T00:00:00.000Z"
+  },
+  "hobbies": [
+   {
+    "hobbie_id": 6,
+    "cantidad_horas": 9
+   }
+  ]
+ }
+]
